@@ -1,2 +1,3 @@
 ### change proc
-```mount—bind /etc/cpuinfo /proc/cpuinfo
+```
+mount—bind /etc/cpuinfo /proc/cpuinfo
