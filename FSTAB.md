@@ -1,13 +1,21 @@
 ```
+config global
+        option	anon_swap 0
+        option	anon_mount 0
+        option	auto_swap 1
+        option	auto_mount 1
+        option	delay_root 5
+        option	check_fs 0
+
 config mount
-        option target /
-        option device /dev/sda0
+        option target /sd
+        option device /dev/sda1
         option fstype ext4
         option options rw,sync
         option enabled 1
         option enabled_fsck 0
 
 config swap
-        option device /dev/sda1
+        option device /dev/sda2
         option enabled 1
 ```
