@@ -1,5 +1,5 @@
 To add USB storage the usb drive should be formated to ext4, like so:
-![](https://blog.mayaseven.com/wp-content/uploads/2014/03/gparted.png)
+![image](https://user-images.githubusercontent.com/3063928/55674881-bed06300-58ba-11e9-9834-2dfd10be1967.png)
 
 To mount it as the /sd folder the fstab should include the following:
 ```
